@@ -1,5 +1,15 @@
 <b>Tic-Tac-Toe Game</b><br>
-A classic, clean, and responsive Tic-Tac-Toe game built entirely with HTML, CSS, and JavaScript. Play against a friend on the same screen!
+A classic, clean, and responsive Tic-Tac-Toe game built entirely with HTML, CSS, and JavaScript. Play against a friend on the same screen!<br>
+<br>
+<b>ScreenShot</b><br>
+<img src="tictactoe.png" alt="My Image" width="400">
+
+<br>
+<b>Watch Video</b><br>
+click on the image to watch the video<br>
+<a href="https://drive.google.com/file/d/1_w7ip0RHOWMuOSn_adjxWrMdsQU7aB-q/view?usp=sharing" target="_blank">
+  <img src="tictactoe.png" alt="Watch the video" width="400">
+</a>
 
 Features<br>
 Classic Gameplay: A standard 3x3 grid for classic Tic-Tac-Toe fun.
